@@ -7778,7 +7778,7 @@ I = \int r^2\,dm, \qquad
 $$</p>
 <ul>
 <li><p>Key idea:<br/>
-Mass farther from the axis contributes <strong>much more</strong> (because of $r^2$).</p>
+Mass further from the axis contributes <strong>much more</strong> (because of $r^2$).</p>
 </li>
 <li><p>Units of $I$: <strong>kg·m²</strong>.</p>
 </li>
@@ -7989,20 +7989,6 @@ $$</p>
 </div>
 </div>
 </div></section></section><section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ea60ffbf">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Flywheel:-Storing-rotational-energy">Flywheel: Storing rotational energy<a class="anchor-link" href="#Flywheel:-Storing-rotational-energy">¶</a></h2><p><strong>stores rotational energy via conservation of angular momentum</strong></p>
-<p><img alt="Schwungrad02.jpg" src="../img/from_wiki/Schwungrad02.jpg" width="140"/>
-<img alt="Lanz_Bulldog_1928-crop.jpg" src="../img/from_wiki/Lanz_Bulldog_1928-crop.jpg" width="250"/></p>
-<p><em><sub>[left] from <a href="https://de.wikipedia.org/wiki/Datei:Schwungrad02.jpg">wikipedia</a>, <a href="//creativecommons.org/licenses/by-sa/3.0/deed.de">Attribution-Share Alike 3.0 Unported</a>;
-[right] from <a href="https://de.wikipedia.org/wiki/Datei:Lanz_Bulldog_1928-crop.jpg">wikipedia</a>, <a href="//creativecommons.org/licenses/by-sa/3.0/deed.de">Attribution-Share Alike 3.0 Unported</a></sub></em></p>
-</div>
-</div>
-</div>
-</div></section></section><section><section>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2c57d55d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -8036,23 +8022,23 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Angular-momentum-for-a-Particle-(cont')">Angular momentum for a Particle (cont')<a class="anchor-link" href="#Angular-momentum-for-a-Particle-(cont')">¶</a></h2><p>$$ \vec L = \vec r \times  \vec p$$</p>
+<h2 id="Comparison-momentum-to-its-angular-counterpart">Comparison momentum to its angular counterpart<a class="anchor-link" href="#Comparison-momentum-to-its-angular-counterpart">¶</a></h2><p>$$ \vec L = \vec r \times  \vec p \quad \leftrightarrow \quad \vec p = m \vec v$$</p>
 <ul>
-<li><p>Time derivative (product rule):<br/>
+<li><p>Time derivative of $\vec L$ via vector product rule and with $\frac{d\vec{r}}{dt} = \vec{v}$, $\vec{p} = m\vec{v}$, and $\vec{F} = \frac{d\vec{p}}{dt}$<br/>
 $$
 \frac{d\vec{L}}{dt}
 = \frac{d\vec{r}}{dt} \times \vec{p}
   + \vec{r} \times \frac{d\vec{p}}{dt}
+$$
+$$
+\frac{d\vec{L}}{dt} = \vec{v} \times m\vec{v}
+  + \vec{r} \times \vec{F}
 $$</p>
 </li>
-<li><p>Substitute $\frac{d\vec{r}}{dt} = \vec{v}$, $\vec{p} = m\vec{v}$, and $\vec{F} = \frac{d\vec{p}}{dt}$:</p>
-<ul>
-<li>First term: $\vec{v} \times m\vec{v} = \vec{0}$ (parallel vectors).</li>
-<li>Remaining term:<br/>
-$$
+<li><p>First term: $\vec{v} \times m\vec{v} = \vec{0}$ (parallel vectors), thus, last terms remains</p>
+<p>$$
 \frac{d\vec{L}}{dt} = \vec{r} \times \vec{F} = \vec{\tau}
-$$</li>
-</ul>
+$$</p>
 </li>
 <li><p>Analogue relation to translational dynamics:<br/>
 $$
@@ -8069,19 +8055,18 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Angular-momentum-for-a-Rigid-Object">Angular momentum for a Rigid Object<a class="anchor-link" href="#Angular-momentum-for-a-Rigid-Object">¶</a></h2><p>$$
-  \vec{L} = I\vec{\omega}
+<h2 id="Comparison-momentum-to-its-angular-counterpart-(cont')">Comparison momentum to its angular counterpart (cont')<a class="anchor-link" href="#Comparison-momentum-to-its-angular-counterpart-(cont')">¶</a></h2><p>$$
+  \vec{L} = I\vec{\omega}  \quad \leftrightarrow \quad \vec p = m \vec v
   $$</p>
 <ul>
-<li>Differentiate (rigid body → $I$ constant):<br/>
+<li>For rigid body, $I$ constant. Differentiating gives:<br/>
 $$
-\frac{d\vec{L}}{dt} = \frac{I d\vec{\omega}}{dt} = I\vec{\alpha}.
+\vec{\tau}_{\text{net}} = \frac{d\vec{L}}{dt} = \frac{I d\vec{\omega}}{dt} = I\vec{\alpha}.
 $$<br/>
 Therefore:<br/>
 $$
-\vec{\tau}_{\text{net}} = I\vec{\alpha}.
-$$<br/>
-Rotational analogue of $F = ma$.</li>
+\vec{\tau}_{\text{net}} = I\vec{\alpha} \quad \leftrightarrow \quad \vec F = m \vec a
+$$</li>
 </ul>
 </div>
 </div>
@@ -8150,11 +8135,10 @@ $$</li>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="Conservation-of-Angular-Momentum---Key-points">Conservation of Angular Momentum - Key points<a class="anchor-link" href="#Conservation-of-Angular-Momentum---Key-points">¶</a></h2><ul>
 <li>Angular momentum is conserved when the <strong>net external torque</strong> is zero.</li>
-<li>Internal forces cannot change total $\vec{L}$, only its distribution.</li>
 <li>Reducing moment of inertia increases angular velocity if $L$ is fixed.</li>
-<li>Conservation applies at all scales: atoms, machinery, stars, galaxies.</li>
-<li>When torque-free, both the <strong>magnitude</strong> and <strong>direction</strong> of $\vec{L}$ remain constant.</li>
+<li>Internal forces cannot change total $\vec{L}$, only its distribution.</li>
 <li>Collisions or mass redistribution obey angular momentum conservation when isolated from external torques.</li>
+<li>Conservation applies at all scales: atoms, machinery, stars, galaxies.</li>
 </ul>
 </div>
 </div>
