@@ -7490,8 +7490,8 @@ $$</p>
 <tbody>
 <tr>
 <td>Relation to $ \vec{L} $ &amp; governing idea</td>
-<td>Acts <strong>along</strong> $ \vec{L} $. Changes $ \frac{d\vec{L}}{dt} $ in the same direction.</td>
-<td>Acts <strong>orthogonal</strong> to $ \vec{L} $. Changes $ \frac{d\vec{L}}{dt} $ sideways to $ \vec{L} $.</td>
+<td>Acts <strong>along or opposite to</strong> $ \vec{L} $. Changes $ \frac{d\vec{L}}{dt} $ in the same direction.</td>
+<td>Acts <strong>perpendicular</strong> to $ \vec{L} $. Changes $ \frac{d\vec{L}}{dt} $ sideways to $ \vec{L} $.</td>
 </tr>
 <tr>
 <td>Effect on $ \vec{L} $</td>
@@ -7548,23 +7548,24 @@ $$</p>
 <ul>
 <li>$\vec{L}$: along the tilted spin axis</li>
 <li>$\vec{\tau}$: perpendicular to the plane containing $\vec{r}$ &amp; $\vec{g}$; <strong>and</strong> perpendicular to $\vec{L}$</li>
-<li>$\vec{\Omega}$: horizontal; describes slow rotation of $\vec{L}$ around vertical</li>
+<li>$\vec{\Omega}$: <strong>angular velocity of precession</strong>; points along vertical; describes slow rotation of $\vec{L}$ around vertical;</li>
 </ul>
 </li>
-<li><p>Tip of $\vec{L}$ moves on a horizontal circle; horizontal component sets radius:
-$$
-L_\perp = L\sin\theta.
-$$</p>
+<li><p>$\theta$ is the angle between the spin axis and the vertical</p>
 </li>
-<li><p>In time $\Delta t$, geometric change of $\vec{L}$ (arc length):
+<li><p>Tip of $\vec{L}$ moves on a horizontal circle; horizontal component sets radius: $L_\perp = L\sin\theta$</p>
+</li>
+<li><p>In an infinitesimal time $dt$, the geometric change of $\vec{L}$ (arc length) is:
 $$
-|\Delta\vec{L}| = L_\perp\,(\Omega\Delta t)
-= L\sin\theta\,\Omega\,\Delta t
+|d\vec L| 
+= L_\perp \Omega\,dt 
+=\underbrace{L\sin\theta}_{\text{radius}}
+\underbrace{\Omega\,dt}_{\text{angle}}
 $$</p>
 </li>
 <li><p>From $\vec \tau = \tfrac{d \vec L}{dt}$:
 $$
-|\Delta\vec{L}| = \tau\,\Delta t
+|d\vec{L}| = \tau\,dt
 $$</p>
 </li>
 </ul>
@@ -7580,7 +7581,7 @@ $$</p>
 <h2 id="Precession-Rate-(cont')">Precession Rate (cont')<a class="anchor-link" href="#Precession-Rate-(cont')">¶</a></h2><ul>
 <li><p>Equate and solve:
 $$
-L\sin\theta\,\Omega\,\Delta t = \tau\,\Delta t
+L\sin\theta\,\Omega\,dt = \tau\,dt
 $$
 $$
 L\sin\theta\,\Omega = \tau
@@ -7593,8 +7594,7 @@ $$
        = \boxed{\frac{Mg\,r}{I\omega}}
 $$</p>
 </li>
-<li><p>A fast spin (large $\omega$) or large moment of inertia $I$ → <strong>slow precession</strong>.<br/>
-Counterclockwise spin (viewed from above) produces clockwise precession (right-hand rule).</p>
+<li><p>A fast spin (large $\omega$) or large moment of inertia $I$ → <strong>slow precession</strong>.</p>
 </li>
 </ul>
 </div>
@@ -7610,6 +7610,11 @@ Counterclockwise spin (viewed from above) produces clockwise precession (right-h
 <img alt="DG_interior.png" src="../img/from_wiki/DG_interior.png" width="350"/></p>
 <p><em><sub>[left] from <a href="https://en.wikipedia.org/wiki/File:Gyroscope_operation.gif">wikipedia</a>, public domain;
 [right] from <a href="https://en.wikipedia.org/wiki/File:DG_interior.png">wikipedia</a>, public domain</sub></em></p>
+<ul>
+<li>A rapidly spinning rotor approximately maintains its axis direction through conservation of angular momentum.</li>
+<li>As the aircraft turns, its body rotates relative to the gyroscope.</li>
+<li>This relative angle indicates a change in heading.</li>
+</ul>
 </div>
 </div>
 </div>
@@ -7623,6 +7628,12 @@ Counterclockwise spin (viewed from above) produces clockwise precession (right-h
 <img alt="Cochlea_and_vestibular_system.gif" src="../img/from_wiki/Cochlea_and_vestibular_system.gif" width="350"/></p>
 <p><em><sub>[left] from <a href="https://en.wikipedia.org/wiki/File:Blausen_0329_EarAnatomy_InternalEar.png">wikipedia</a>, <a href="//creativecommons.org/licenses/by-sa/3.0/deed.en">Attribution-Share Alike 3.0 Unported</a>;
 [right] from <a href="https://en.wikipedia.org/wiki/File:Cochlea_and_vestibular_system.gif">wikipedia</a> by Nevit Dilmen, <a href="//creativecommons.org/licenses/by-sa/3.0/deed.en">Attribution-Share Alike 3.0 Unported</a></sub></em></p>
+<ul>
+<li>When the head accelerates rotationally, the fluid (endolymph) initially lags behind because of its inertia.</li>
+<li>This deflects an elastic structure (cupula), bending sensory hair bundles and generating nerve signals.</li>
+<li>During prolonged rotation at constant angular velocity, the response fades. Stopping can then produce a temporary sensation of rotation in the opposite direction.</li>
+<li><strong>Ear senses fluid displacement, rather then gyroscopic precession.</strong></li>
+</ul>
 </div>
 </div>
 </div>
@@ -7665,7 +7676,7 @@ $$</p>
 </li>
 <li><p>Meaning $\vec{\omega} \times \vec{r}$:</p>
 <ul>
-<li><strong>Velocity of the rotating axes themselves</strong></li>
+<li><strong>Velocity due to rotation of the coordinate system at position $vec r$.</strong></li>
 <li>The cross product guarantees direction perpendicular &amp; magnitude $= \omega r_\perp$ (tangential speed)</li>
 </ul>
 </li>
@@ -7674,6 +7685,7 @@ $$</p>
 </ul>
 <p><img alt="Carousel.gif" src="../img/from_wiki/Carousel.gif" width="300"/></p>
 <p><em><sub>from <a href="https://en.wikipedia.org/wiki/File:Carousel.gif">wikipedia</a>, <a href="//creativecommons.org/licenses/by-sa/4.0/deed.en">Attribution-Share Alike 4.0 International</a></sub></em></p>
+<p><sub>for German speakers, highly recommended to check out Prof. Matzdorf's <a href="https://www.youtube.com/watch?v=vifjPvqjxZE">video 1</a> and <a href="https://www.youtube.com/watch?v=MnhwtRCf6uE">video 2</a></sub></p>
 </div>
 </div>
 </div>
@@ -7684,21 +7696,22 @@ $$</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="Acceleration-Transformation">Acceleration Transformation<a class="anchor-link" href="#Acceleration-Transformation">¶</a></h2><ul>
-<li><p>Want to explain forces (dynamics) $\rightarrow$ study motion (kinematics) first</p>
-</li>
-<li><p>Differentiate the velocity relation to obtain the acceleration transformation
-$$
-\vec{v}_S = \vec{v}_{S'} + \vec{\omega}\times\vec{r}
-$$</p>
-</li>
-<li><p>Take time derivative to get velocity in $S$ (inertial, non-rotating frame):</p>
-</li>
+<li>Want to explain forces (dynamics) → study motion (kinematics) first.</li>
+<li>Both frames share the same fixed origin.</li>
+<li>Start from the velocity relation:</li>
 </ul>
 <p>$$
-\vec{a}_S
-= \frac{d}{dt}\big(\vec{v}_{S'} + \vec{\omega}\times\vec{r}\big)
-= \frac{d\vec{v}_{S'}}{dt} + \frac{d}{dt}\big(\vec{\omega}\times\vec{r}\big)
+\vec v_S=\vec v_{S'}+\vec\omega\times\vec r
 $$</p>
+<ul>
+<li>Differentiate in the inertial frame $S$ to obtain acceleration:</li>
+</ul>
+<p>$$
+\vec a_S=\underbrace{\color{#0072B2}{\frac{d\vec v_{S'}}{dt}}}_{\text{first term}}+\underbrace{\color{#B85C00}{\frac{d}{dt}\big(\vec\omega\times\vec r\big)}}_{\text{second term}}
+$$</p>
+<ul>
+<li>All time derivatives below are taken in $S$.</li>
+</ul>
 </div>
 </div>
 </div>
@@ -7708,9 +7721,21 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Acceleration-Transformation---First-Term">Acceleration Transformation - First Term<a class="anchor-link" href="#Acceleration-Transformation---First-Term">¶</a></h2><p>$$\vec{a}_S = \frac{d\vec{v}_{S'}}{dt} + \frac{d}{dt}\big(\vec{\omega}\times\vec{r}\big)$$</p>
-<p>The first term is just the acceleration seen in the rotating frame $\tfrac{d\vec{v}_{S'}}{dt} = \vec{a}_{S'}$</p>
-<p>$$\vec{a}_S = \vec{a}_{S'} + \frac{d}{dt}\big(\vec{\omega}\times\vec{r}\big)$$</p>
+<h2 id="Acceleration-Transformation-%E2%80%93-First-Term">Acceleration Transformation – First Term<a class="anchor-link" href="#Acceleration-Transformation-%E2%80%93-First-Term">¶</a></h2><p>$$
+\vec a_S=\color{#0072B2}{\frac{d\vec v_{S'}}{dt}}+\color{#B85C00}{\frac{d}{dt}\big(\vec\omega\times\vec r\big)}
+$$</p>
+<ul>
+<li>The first term includes relative acceleration <strong>and</strong> rotation of the axes:</li>
+</ul>
+<p>$$
+\color{#0072B2}{\frac{d\vec v_{S'}}{dt}=\underbrace{\vec a_{S'}}_{\text{relative acceleration}}+\underbrace{\vec\omega\times\vec v_{S'}}_{\text{rotation of axes}}}
+$$</p>
+<ul>
+<li>Substitute:</li>
+</ul>
+<p>$$
+\vec a_S=\color{#0072B2}{\vec a_{S'}+\vec\omega\times\vec v_{S'}}+\color{#B85C00}{\frac{d}{dt}\big(\vec\omega\times\vec r\big)}
+$$</p>
 </div>
 </div>
 </div>
@@ -7720,27 +7745,26 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Acceleration-Transformation---Second-Term">Acceleration Transformation - Second Term<a class="anchor-link" href="#Acceleration-Transformation---Second-Term">¶</a></h2><p>$$\vec{a}_S = \vec{a}_{S'} + \frac{d}{dt}\big(\vec{\omega}\times\vec{r}\big)$$</p>
-<p>Apply the product rule for the second term (cross product):</p>
-<p>$$
-\frac{d}{dt}\big(\vec{\omega}\times\vec{r}\big)
-= \frac{d\vec{\omega}}{dt}\times\vec{r}
-+ \vec{\omega}\times\frac{d\vec{r}}{dt}
+<h2 id="Acceleration-Transformation-%E2%80%93-Second-Term">Acceleration Transformation – Second Term<a class="anchor-link" href="#Acceleration-Transformation-%E2%80%93-Second-Term">¶</a></h2><p>$$
+\vec a_S=\color{#0072B2}{\vec a_{S'}+\vec\omega\times\vec v_{S'}}+\color{#B85C00}{\frac{d}{dt}\big(\vec\omega\times\vec r\big)}
 $$</p>
-<p>For the second term of the second term, use $\dfrac{d\vec{r}}{dt} = \vec{v}_S = \vec{v}_{S'} + \vec{\omega}\times\vec{r}$:</p>
+<ul>
+<li>Apply the product rule:</li>
+</ul>
 <p>$$
-\vec{\omega}\times\frac{d\vec{r}}{dt}
-= \vec{\omega}\times(\vec{v}_{S'} + \vec{\omega}\times\vec{r})
-= \vec{\omega}\times\vec{v}_{S'} + \vec{\omega}\times(\vec{\omega}\times\vec{r})
+\color{#B85C00}{\frac{d}{dt}\big(\vec\omega\times\vec r\big)=\frac{d\vec\omega}{dt}\times\vec r+\vec\omega\times\frac{d\vec r}{dt}}
 $$</p>
-<p>Thus,</p>
+<ul>
+<li>Insert $\frac{d\vec r}{dt}=\vec v_S=\vec v_{S'}+\vec\omega\times\vec r$:</li>
+</ul>
 <p>$$
-\vec{a}_S
-= \vec{a}_{S'}
-+ \frac{d\vec{\omega}}{dt}\times\vec{r}
-+ \vec{\omega}\times\vec{v}_{S'}
-+ \vec{\omega}\times(\vec{\omega}\times\vec{r})
-+ \vec{\omega}\times\vec{v}_{S'}
+\color{#B85C00}{\vec\omega\times\frac{d\vec r}{dt}=\vec\omega\times\vec v_{S'}+\vec\omega\times(\vec\omega\times\vec r)}
+$$</p>
+<ul>
+<li>Substitute:</li>
+</ul>
+<p>$$
+\vec a_S=\color{#0072B2}{\vec a_{S'}+\vec\omega\times\vec v_{S'}}+\color{#B85C00}{\frac{d\vec\omega}{dt}\times\vec r+\vec\omega\times\vec v_{S'}+\vec\omega\times(\vec\omega\times\vec r)}
 $$</p>
 </div>
 </div>
@@ -7751,21 +7775,17 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Acceleration-Transformation---Final-Equation">Acceleration Transformation - Final Equation<a class="anchor-link" href="#Acceleration-Transformation---Final-Equation">¶</a></h2><p>$$
-\vec{a}_S
-= \vec{a}_{S'}
-+ \frac{d\vec{\omega}}{dt}\times\vec{r}
-+ \vec{\omega}\times\vec{v}_{S'}
-+ \vec{\omega}\times(\vec{\omega}\times\vec{r})
-+ \vec{\omega}\times\vec{v}_{S'}
-$$</p>
-<p>Combine the identical $\vec{\omega}\times\vec{v}_{S'}$ terms:</p>
+<h2 id="Acceleration-Transformation-%E2%80%93-Final-Equation">Acceleration Transformation – Final Equation<a class="anchor-link" href="#Acceleration-Transformation-%E2%80%93-Final-Equation">¶</a></h2><ul>
+<li>Two identical contributions arise:</li>
+</ul>
 <p>$$
-\vec{a}_S
-= \vec{a}_{S'}
-+ 2\vec{\omega}\times\vec{v}_{S'}
-+ \vec{\omega}\times(\vec{\omega}\times\vec{r})
-+ \frac{d\vec{\omega}}{dt}\times\vec{r}
+\vec a_S=\color{#0072B2}{\vec a_{S'}}+\underbrace{\color{#0072B2}{\vec\omega\times\vec v_{S'}}}_{\color{#0072B2}{\text{from first term}}}+\underbrace{\color{#B85C00}{\vec\omega\times\vec v_{S'}}}_{\color{#B85C00}{\text{from second term}}}+\color{#B85C00}{\vec\omega\times(\vec\omega\times\vec r)}+\color{#B85C00}{\frac{d\vec\omega}{dt}\times\vec r}
+$$</p>
+<ul>
+<li>Combine them to obtain:</li>
+</ul>
+<p>$$
+\boxed{\vec a_S=\underbrace{\vec a_{S'}}_{\text{relative acceleration}}+\underbrace{2\vec\omega\times\vec v_{S'}}_{\text{Coriolis term}}+\underbrace{\vec\omega\times(\vec\omega\times\vec r)}_{\text{centripetal term}}+\underbrace{\frac{d\vec\omega}{dt}\times\vec r}_{\text{Euler term}}}
 $$</p>
 </div>
 </div>
@@ -7780,7 +7800,7 @@ $$</p>
 <p>$$
 m\vec{a}_S = \sum \vec{F}_{\text{real}}
 $$</p>
-<p>Insert the acceleration transformation and solve for $m\vec{a}_{S'}$:</p>
+<p><strong>To retain the form of Newton’s second law in the rotating reference frame, we must introduce additional terms known as fictitious forces</strong>. We obtain these terms by inserting the acceleration transformation and solving for $m\vec{a}_{S'}$:</p>
 <p>$$
 m \Big[ \vec{a}_{S'} + 2\vec{\omega}\times\vec{v}_{S'} + \vec{\omega}\times(\vec{\omega}\times\vec{r}) + \frac{d\vec{\omega}}{dt}\times\vec{r} \Big] = \sum \vec{F}_{\text{real}}
 $$</p>
@@ -7797,7 +7817,6 @@ m\vec{a}_{S'}
 + \frac{d\vec{\omega}}{dt}\times\vec{r}
 \Big].
 $$</p>
-<p><strong>In the rotating reference frame we observe real and fictitious forces, solely due to the rotation of the frame</strong>:</p>
 <p>$$
 m\vec{a}_{S'} = \sum \vec{F}_{\text{real}} + \sum \vec{F}_{\text{fictitious}}
 $$</p>
@@ -7897,6 +7916,7 @@ $$
 \vec{a}_C = - 2\,\vec{\omega} \times \vec{v}_{S'}
 $$</li>
 <li>Appears only for objects <strong>moving in the rotating frame</strong>  $\rightarrow$  no Coriolis force when $\vec{v}_{S'} = 0$</li>
+<li>$\vec{v}_{S'}$ is the velocity of the object measured relative to the rotating reference frame $S'$</li>
 <li><strong>Independent of position</strong></li>
 <li>Direction: always <strong>perpendicular</strong> to both the rotation axis and the velocity</li>
 <li>Magnitude for speed $v$ at angle $\phi$ between $\vec{\omega}$ and $\vec{v}_{S'}$:<br/>
@@ -7915,20 +7935,21 @@ $$</li>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="Foucault-Pendulum">Foucault Pendulum<a class="anchor-link" href="#Foucault-Pendulum">¶</a></h2><p><code>md12 - Foucault Pendulum</code></p>
 <ul>
-<li>A <strong>Foucault pendulum</strong> demonstrates Earth’s rotation through the <strong>apparent precession</strong> $\Omega_p$ of its swing plane</li>
-<li>Earth is rotating underneath the pendulum's swing plane</li>
-<li>Precession rate:<br/>
-$$\Omega_p = \omega \sin\phi$$
-where<ul>
-<li>$\Omega_p$: relative precession angular frequency of pendulum relative of Earth (rotating frame)</li>
-<li>$\omega$: Earth’s rotation rate ($\approx 15^\circ$/h)</li>
+<li>A <strong>Foucault pendulum</strong> demonstrates Earth's rotation through the <strong>apparent precession</strong> of its swing plane relative to Earth's surface</li>
+<li>The precession is determined by the <strong>local vertical component</strong> of Earth's rotation vector</li>
+<li>Magnitude of the precession rate:
+$$
+\Omega_p = \Omega|\sin\phi|
+$$<ul>
+<li>$\Omega_p$: angular speed of precession relative to Earth</li>
+<li>$\Omega$: Earth's rotation rate ($\approx 15^\circ/\text{h}$)</li>
 <li>$\phi$: geographic latitude</li>
 </ul>
 </li>
-<li><strong>Precession periods</strong> (time $T$ for one full rotation of the swing plane):<ul>
-<li>Poles ($\phi = 90^\circ$): $T = 24$ h</li>
-<li>Equator ($\phi = 0^\circ$): $\Omega_p = 0$ (no precession)</li>
-<li>Mid-latitudes ($\phi = 45^\circ$): $T \approx 34$ h</li>
+<li>Precession period: $T_p = \frac{2\pi}{\Omega_p} = \frac{2\pi}{\Omega|\sin\phi|}$<ul>
+<li><strong>Poles</strong> ($|\phi|=90^\circ$): $T_p\approx24$ h</li>
+<li><strong>Equator</strong> ($\phi=0^\circ$): no precession</li>
+<li><strong>Mid-latitudes</strong> ($|\phi|=45^\circ$): $T_p\approx34$ h</li>
 </ul>
 </li>
 </ul>
@@ -7951,20 +7972,28 @@ where<ul>
 \qquad
 \vec{a}_C = -2\,\vec{\Omega} \times \vec{v}_{S'}.
 $$</p>
-<p>Only <strong>moving</strong> air or water experiences the Coriolis force. Its <em>horizontal</em> magnitude is
-$$
-a_{C,h} = 2\omega v \sin\phi,
-$$
-with $\vec{\Omega}$ = Earth’s rotation vector, $\omega$ = Earth’s rotation rate (scalar magnitude; same everywhere), $\vec{v}_{S'}$ = velocity <strong>relative to Earth</strong>, $\phi$ = latitude</p>
+<p>While $\vec{\Omega}$ points along Earth's rotation axis,
+its <strong>local vertical component</strong> depends on the latitude $\phi$:</p>
+<p>$$
+\Omega_{\text{vertical}} = \Omega\sin\phi.
+$$</p>
+<p>For horizontal motion, only this vertical component contributes
+to the <strong>horizontal Coriolis acceleration</strong>:</p>
+<p>$$
+\boxed{a_{C,h} = 2\Omega v|\sin\phi|}
+$$</p>
+<p>with $\Omega$ = Earth's rotation rate,
+$v$ = speed relative to Earth, $\phi$ = latitude.</p>
 <ul>
-<li><strong>Northern Hemisphere</strong> ($\phi&gt;0$): always <strong>90° to the right</strong> of motion</li>
-<li><strong>Southern Hemisphere</strong> ($\phi&lt;0$): always <strong>90° to the left</strong></li>
-<li><strong>Equator</strong> ($\phi=0$): no horizontal Coriolis</li>
+<li><strong>Northern Hemisphere</strong> ($\phi&gt;0$): <strong>90° to the right</strong> of motion</li>
+<li><strong>Southern Hemisphere</strong> ($\phi&lt;0$): <strong>90° to the left</strong> of motion</li>
+<li><strong>Equator</strong> ($\phi=0$): no horizontal deflection</li>
+<li><strong>Poles</strong> ($|\phi|=90^\circ$): maximum horizontal deflection</li>
 </ul>
 <p><img alt="Earth_coordinates.svg" src="../img/from_wiki/Earth_coordinates.svg" width="300"/>
 <img alt="Coriolis_effect14.png" src="../img/from_wiki/Coriolis_effect14.png" width="300"/></p>
-<p><em><sub>[left] from <a href="https://en.wikipedia.org/wiki/File:Earth_coordinates.svg">wikipedia</a>, <a href="//creativecommons.org/licenses/by-sa/4.0/deed.en">Attribution-Share Alike 4.0 International</a>;
-[right] from <a href="https://en.wikipedia.org/wiki/File:Coriolis_effect14.png">wikipedia</a>, <a href="//creativecommons.org/licenses/by-sa/3.0/deed.en">Attribution-Share Alike 3.0 Unported</a></sub></em></p>
+<p><em><sub>[left] from <a href="https://en.wikipedia.org/wiki/File:Earth_coordinates.svg">wikipedia</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>;
+[right] from <a href="https://en.wikipedia.org/wiki/File:Coriolis_effect14.png">wikipedia</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></sub></em></p>
 </div>
 </div>
 </div>
