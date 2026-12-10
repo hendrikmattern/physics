@@ -7674,7 +7674,7 @@ $$</li>
 <ul>
 <li>In a fluid at rest, pressure is <strong>the same in all directions</strong></li>
 <li>Pressure in static fluids does <strong>not</strong> depend on orientation or container shape</li>
-<li>If pressure were not isotropic, there would be a <strong>pressure difference</strong> $\rightarrow$ a net force would act $\rightarrow$ the fluid would start to flow</li>
+<li>If pressure was not isotropic, there would be a <strong>pressure difference</strong> $\rightarrow$ a net force would act $\rightarrow$ the fluid would start to flow</li>
 <li>Fluids exert forces <strong>perpendicular</strong> to surfaces.</li>
 </ul>
 </div>
@@ -7699,20 +7699,17 @@ $$</li>
 </li>
 <li><p>Force balance in $y$ (no acceleration):
 $$
-(P + \mathrm{d}P)A \;-\; PA \;-\; \rho g\,A\,\mathrm{d}y = 0
+(P + \mathrm{d}P)A \;-\; PA \;-\; \rho g\,A\,(- \mathrm{d}y) = 0
 \quad\Rightarrow\quad
-\mathrm{d}P\,A - \rho g\,A\,\mathrm{d}y = 0
+\mathrm{d}P\,A + \rho g\,A\,\mathrm{d}y = 0
 \quad\Rightarrow\quad
-\boxed{\mathrm{d}P = \rho g\,\mathrm{d}y}
-
-$$</p>
-</li>
-<li><p>Since pressure increases <strong>downward</strong> while $y$ increases <strong>upward</strong>, we have
-$$
+\mathrm{d}P = - \rho g\,\mathrm{d}y
+\quad\Rightarrow\quad
 \boxed{\frac{\mathrm{d}P}{\mathrm{d}y} = -\,\rho g}
 $$</p>
 </li>
 </ul>
+<p><img alt="HydrostatischesFluessigkeitselementMitKraeften.png" src="../img/HydrostatischesFluessigkeitselementMitKraeften.png" width="300"/></p>
 </div>
 </div>
 </div>
@@ -8099,15 +8096,17 @@ $$</p>
 </li>
 <li><p>Floating condition ($W_{\text{app}} = 0 \; \leftrightarrow \; W = F_B$):<br/>
 $$
-\frac{V_{\text{sub}}}{V_{\text{obj}}}
-= \frac{\rho_{\text{obj}}}{\rho_{\text{fluid}}}
+\frac{V_{\text{submerged}}}{V_{\text{object}}}
+= \frac{\rho_{\text{object}}}{\rho_{\text{fluid}}}
 $$</p>
 </li>
 </ul>
 <p><img alt="Canard_Colvert_02.jpg" src="../img/from_wiki/Canard_Colvert_02.jpg" width="120"/>
-<img alt="Center_of_buoyancy.svg" src="../img/from_wiki/Center_of_buoyancy.svg" width="300"/></p>
+<img alt="Center_of_buoyancy.svg" src="../img/from_wiki/Center_of_buoyancy.svg" width="300"/>
+<img alt="Cartesischer_Taucher_animiert.gif" src="../img/from_wiki/Cartesischer_Taucher_animiert.gif" width="140"/></p>
 <p><em><sub>[left] from <a href="https://en.wikipedia.org/wiki/File:Canard_Colvert_02.jpg">wikipedia</a>, <a href="//creativecommons.org/licenses/by-sa/4.0/deed.en">Attribution-Share Alike 4.0 International</a>;
-[right] from <a href="https://de.wikipedia.org/wiki/Datei:Center_of_buoyancy.svg">wikipedia</a>, <a href="//creativecommons.org/licenses/by-sa/4.0/deed.de">Attribution-Share Alike 4.0 International</a></sub></em></p>
+[middle] from <a href="https://de.wikipedia.org/wiki/Datei:Center_of_buoyancy.svg">wikipedia</a>, <a href="//creativecommons.org/licenses/by-sa/4.0/deed.de">Attribution-Share Alike 4.0 International</a>;
+[right] from <a href="https://de.wikipedia.org/wiki/Datei:Cartesischer_Taucher_animiert.gif">wikipedia</a>, gemeinfrei</sub></em></p>
 </div>
 </div>
 </div>
@@ -8148,11 +8147,12 @@ Any object wholly or partially immersed in a fluid experiences an upward buoyant
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Surface-Tension---Molecular-Perspective">Surface Tension - Molecular Perspective<a class="anchor-link" href="#Surface-Tension---Molecular-Perspective">¶</a></h2><ul>
-<li><strong>Cohesion</strong>: attraction between molecules of the same substance</li>
-<li><strong>Adhesion</strong>: attraction between molecules of different substances</li>
-<li><strong>Bulk molecules</strong>: many neighbors → many cohesive bonds → low energy</li>
-<li><strong>Surface molecules</strong>: fewer neighbors → fewer bonds → higher energy (costs work to create surface)</li>
+<h2 id="Surface-Tension-%E2%80%93-Molecular-Perspective">Surface Tension – Molecular Perspective<a class="anchor-link" href="#Surface-Tension-%E2%80%93-Molecular-Perspective">¶</a></h2><ul>
+<li><strong>Cohesion</strong> is the attraction between molecules of the same substance.</li>
+<li><strong>Adhesion</strong> is the attraction between molecules of different substances.</li>
+<li><strong>In the bulk</strong>, each water molecule is surrounded by other water molecules on all sides.</li>
+<li><strong>At the surface</strong>, a water molecule has fewer neighboring water molecules and therefore fewer cohesive interactions.</li>
+<li>$\Rightarrow$ <strong>Creating more surface requires work</strong> because some water molecules must be pulled apart against their mutual attraction.</li>
 </ul>
 <p><img alt="WassermolekleInTrpfchen.svg" src="../img/from_wiki/WassermolekleInTrpfchen.svg" width="300"/></p>
 <p><em><sub>from <a href="https://en.wikipedia.org/wiki/File:Wassermolek%C3%BCleInTr%C3%B6pfchen.svg">wikipedia</a>, public domain</sub></em></p>
@@ -8166,11 +8166,11 @@ Any object wholly or partially immersed in a fluid experiences an upward buoyant
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="Definition-of-Specific-Surface-Energy-&amp;-Surface-Tension">Definition of Specific Surface Energy &amp; Surface Tension<a class="anchor-link" href="#Definition-of-Specific-Surface-Energy-&amp;-Surface-Tension">¶</a></h2><ul>
-<li><p>Enlarging a liquid surface by $\Delta A$ requires work $\Delta W$.<br/>
+<li><p>Reversibly enlarging a liquid surface by $\Delta A$ at constant temperature requires work $\Delta W$.<br/>
 <strong>Specific surface energy:</strong><br/>
 $$\varepsilon = \frac{\Delta W}{\Delta A}$$</p>
 </li>
-<li><p>A liquid surface pulls tangentially along any line in the interface.<br/>
+<li><p>Across a line of length $L$ in the interface, the surface exerts a force $F$ tangent to the surface and perpendicular to the line.<br/>
 <strong>Surface tension:</strong><br/>
 $$\gamma = \frac{F}{L}$$</p>
 </li>
@@ -8221,9 +8221,10 @@ $$\gamma = \varepsilon$$</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>$$
-\Delta P = \frac{4\varepsilon}{r} = \frac{4\gamma}{r}.
+\Delta P = P_{\rm in}-P_{\rm out} = \frac{4\varepsilon}{r} = \frac{4\gamma}{r}.
 $$</p>
-<p>$\rightarrow$ pressure difference large the smaller the droplet</p>
+<p>$\rightarrow$ the pressure difference is larger, the smaller the droplet</p>
+<p>$\rightarrow$ at the same surface tension, the smaller bubble has the higher internal pressure.</p>
 </div>
 </div>
 </div>
@@ -8233,12 +8234,13 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Excess-Pressure-in-a-Spherical-Droplet-(Surface%E2%80%93Energy-Derivation)">Excess Pressure in a Spherical Droplet (Surface–Energy Derivation)<a class="anchor-link" href="#Excess-Pressure-in-a-Spherical-Droplet-(Surface%E2%80%93Energy-Derivation)">¶</a></h3><p>Small radial increase: $r \to r + \Delta r$</p>
-<p><strong>Work by pressure</strong>
+<h3 id="Excess-Pressure-in-a-Spherical-Droplet-(Surface%E2%80%93Energy-Derivation)">Excess Pressure in a Spherical Droplet (Surface–Energy Derivation)<a class="anchor-link" href="#Excess-Pressure-in-a-Spherical-Droplet-(Surface%E2%80%93Energy-Derivation)">¶</a></h3><p>Consider a small, slow expansion: $r \to r + \Delta r$.</p>
+<p><strong>Work by pressure</strong><br/>
+The inside pressure pushes outward against the outside pressure, so the net work depends on $\Delta P = P_{\rm in}-P_{\rm out}$.
 $$
-\Delta V = 4\pi r^2 \Delta r,
+\Delta V \approx 4\pi r^2 \Delta r,
 \qquad
-\Delta W = p\,\Delta V = p(4\pi r^2 \Delta r)
+\Delta W = \Delta P\,\Delta V \approx \Delta P(4\pi r^2 \Delta r)
 $$</p>
 <p><strong>Increase in surface energy</strong>
 $$
@@ -8248,12 +8250,13 @@ $$
 \Delta E = 4\pi\varepsilon\big[(r+\Delta r)^2 - r^2\big]
        \approx 8\pi r\varepsilon\,\Delta r
 $$</p>
-<p><strong>Energy balance</strong>
+<p><strong>Energy balance</strong><br/>
+The net pressure work supplies the energy needed to create the extra surface area.
 $$
 \Delta W = \Delta E
 $$
 $$
-p(4\pi r^2 \Delta r) = 8\pi r\varepsilon\,\Delta r
+\Delta P(4\pi r^2 \Delta r) = 8\pi r\varepsilon\,\Delta r
 $$</p>
 <p><strong>Result</strong>
 $$
@@ -8271,15 +8274,15 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Soap-Bubble-(two-surfaces)">Soap Bubble (two surfaces)<a class="anchor-link" href="#Soap-Bubble-(two-surfaces)">¶</a></h3><p>Twice the surface energy:
+<h3 id="Soap-Bubble-(two-surfaces)">Soap Bubble (two surfaces)<a class="anchor-link" href="#Soap-Bubble-(two-surfaces)">¶</a></h3><p>For the same expansion, both surfaces (inner and outer film) of a thin soap film gain area, so the surface energy increases twice as much:
 $$
-\Delta E_{\text{bubble}} = 2 \times (8\pi r\varepsilon\,\Delta r)
-$$</p>
-<p>Result:
+\Delta E_{\text{bubble}} \approx 2 \times (8\pi r\varepsilon\,\Delta r)
 $$
-\Delta P = \frac{4\gamma}{r}
+Therefore, a soap bubble has <strong>twice the excess pressure</strong> of a droplet with the same radius and surface tension:
+$$
+\Delta P = P_{\rm in} - P_{\rm out} = \frac{4\gamma}{r}
 $$</p>
-<p>A soap bubble has <strong>twice</strong> the excess pressure of a droplet of the same radius.</p>
+<p>$\rightarrow$ In the experiment, both bubbles have the same outside pressure and surface tension. Because $4\gamma/r$ is larger at smaller $r$, the <strong>smaller bubble has the higher internal pressure</strong>, so air flows into the larger bubble.</p>
 </div>
 </div>
 </div>

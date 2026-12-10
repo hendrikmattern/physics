@@ -2384,3 +2384,9 @@
 <img src="../img/from_wiki/Galvanometer_diagram.svg" alt="Galvanometer_diagram.svg" width="300"/>
 
 *<sub>from [wikipedia](https://en.wikipedia.org/wiki/File:Galvanometer_diagram.svg), [Attribution-Share Alike 4.0 International](//creativecommons.org/licenses/by-sa/4.0/deed.en)</sub>*
+
+---
+
+<img src="../img/from_wiki/Cartesischer_Taucher_animiert.gif" alt="Cartesischer_Taucher_animiert.gif" width="300"/>
+
+*<sub>from [wikipedia](https://de.wikipedia.org/wiki/Datei:Cartesischer_Taucher_animiert.gif), gemeinfrei</sub>*
